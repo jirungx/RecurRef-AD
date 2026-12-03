@@ -1,0 +1,1306 @@
+{
+  "m1": {
+    "full": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9769246420859501,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.9304833304938787,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9842646841195118,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.9114403541475758,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 111,
+      "false_alarm_episodes": 1,
+      "unannotated_alarm_hours": 19.432868611106667,
+      "alarm_occupancy": 0.020376874556410143,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "distance_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.8775597602190092,
+          "Event_Recall": 0.6545454545454545,
+          "Event_F05": 0.8215749637965508,
+          "channel_aware": {
+            "channel_precision": 0.6227272727272727,
+            "channel_recall": 0.4424540220923376,
+            "channel_F0.50": 0.5569288465891784
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9201221824518535,
+          "Event_Recall": 0.6373626373626373,
+          "Event_F05": 0.8451350443110925,
+          "channel_aware": {
+            "channel_precision": 0.6177248677248677,
+            "channel_recall": 0.357587567621778,
+            "channel_F0.50": 0.4998651001224707
+          }
+        }
+      },
+      "alarm_episodes": 92,
+      "false_alarm_episodes": 5,
+      "unannotated_alarm_hours": 30.386128333326667,
+      "alarm_occupancy": 0.017886107852083603,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_166",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_recurrence_screening": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9758427764800963,
+          "Event_Recall": 0.7454545454545455,
+          "Event_F05": 0.9190358156511473,
+          "channel_aware": {
+            "channel_precision": 0.7272727272727273,
+            "channel_recall": 0.5279294661884714,
+            "channel_F0.50": 0.6576481144264347
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9837764575896906,
+          "Event_Recall": 0.6813186813186813,
+          "Event_F05": 0.9035535582441613,
+          "channel_aware": {
+            "channel_precision": 0.6699226699226699,
+            "channel_recall": 0.40840324177962717,
+            "channel_F0.50": 0.5575073208256605
+          }
+        }
+      },
+      "alarm_episodes": 99,
+      "false_alarm_episodes": 1,
+      "unannotated_alarm_hours": 19.432868611106667,
+      "alarm_occupancy": 0.01761567418868321,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_historical_support": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9380200058916494,
+          "Event_Recall": 0.8363636363636363,
+          "Event_F05": 0.915758706752234,
+          "channel_aware": {
+            "channel_precision": 0.8181818181818182,
+            "channel_recall": 0.5844531940329539,
+            "channel_F0.50": 0.7292580876243978
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9569757071742117,
+          "Event_Recall": 0.7472527472527473,
+          "Event_F05": 0.9061139599525245,
+          "channel_aware": {
+            "channel_precision": 0.7359307359307359,
+            "channel_recall": 0.45584970948136694,
+            "channel_F0.50": 0.6142716877134398
+          }
+        }
+      },
+      "alarm_episodes": 112,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 43.90786777777278,
+      "alarm_occupancy": 0.023885384366082937,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_141",
+        "id_142",
+        "id_143",
+        "id_145",
+        "id_146",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_two_sample_pulse_handling": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9144461572388007,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.8844388395773685,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9407161562839647,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.881219595755469,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 121,
+      "false_alarm_episodes": 4,
+      "unannotated_alarm_hours": 26.683977222215557,
+      "alarm_occupancy": 0.02053033854053506,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_accumulator_reset_correction": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9769246420859501,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.9304833304938787,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9842646841195118,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.9114403541475758,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 111,
+      "false_alarm_episodes": 1,
+      "unannotated_alarm_hours": 19.432868611106667,
+      "alarm_occupancy": 0.020376874556410143,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_single_observation_pulse": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9343862034271707,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.8992878712166292,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9554770000845555,
+          "Event_Recall": 0.7142857142857143,
+          "Event_F05": 0.8950322836345913,
+          "channel_aware": {
+            "channel_precision": 0.7028897028897029,
+            "channel_recall": 0.4260591206992424,
+            "channel_F0.50": 0.5819920487073077
+          }
+        }
+      },
+      "alarm_episodes": 120,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 23.136408611105555,
+      "alarm_occupancy": 0.020493961922790016,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_level_transition": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9769246420859501,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.9304833304938787,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9842646841195118,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.9114403541475758,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 111,
+      "false_alarm_episodes": 1,
+      "unannotated_alarm_hours": 19.432868611106667,
+      "alarm_occupancy": 0.020376874556410143,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_initial_distance_corrections": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9343862034271707,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.8992878712166292,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9554770000845555,
+          "Event_Recall": 0.7142857142857143,
+          "Event_F05": 0.8950322836345913,
+          "channel_aware": {
+            "channel_precision": 0.7028897028897029,
+            "channel_recall": 0.4260591206992424,
+            "channel_F0.50": 0.5819920487073077
+          }
+        }
+      },
+      "alarm_episodes": 120,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 23.136408611105555,
+      "alarm_occupancy": 0.020493961922790016,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "without_cross_channel_voting": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9663223788350184,
+          "Event_Recall": 0.5272727272727272,
+          "Event_F05": 0.8283690489882568,
+          "channel_aware": {
+            "channel_precision": 0.509090909090909,
+            "channel_recall": 0.37638296671093735,
+            "channel_F0.50": 0.45932443362525993
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.980042980562899,
+          "Event_Recall": 0.5494505494505495,
+          "Event_F05": 0.8472488808162659,
+          "channel_aware": {
+            "channel_precision": 0.5380545380545381,
+            "channel_recall": 0.3189677593638492,
+            "channel_F0.50": 0.4400557211753391
+          }
+        }
+      },
+      "alarm_episodes": 89,
+      "false_alarm_episodes": 1,
+      "unannotated_alarm_hours": 19.431757499996667,
+      "alarm_occupancy": 0.020376774975014122,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_119",
+        "id_120",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_161",
+        "id_162",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "pulse_distance_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9344496481288768,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.8993348847833585,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.9548836390459607,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.891127864893086,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 117,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 19.43342416666222,
+      "alarm_occupancy": 0.020376901714972695,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    },
+    "pulse_veto_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 55,
+          "Event_Precision": 0.9343254262858778,
+          "Event_Recall": 0.7818181818181819,
+          "Event_F05": 0.899242832978581,
+          "channel_aware": {
+            "channel_precision": 0.7636363636363637,
+            "channel_recall": 0.5521718904308957,
+            "channel_F0.50": 0.6888169455952659
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 91,
+          "Event_Precision": 0.954756700793344,
+          "Event_Recall": 0.7032967032967034,
+          "Event_F05": 0.8910394192840492,
+          "channel_aware": {
+            "channel_precision": 0.6919006919006919,
+            "channel_recall": 0.4252138121616261,
+            "channel_F0.50": 0.5787599866517162
+          }
+        }
+      },
+      "alarm_episodes": 117,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 26.683699444437778,
+      "alarm_occupancy": 0.020530320434826693,
+      "anomaly_hits": [
+        "id_115",
+        "id_116",
+        "id_118",
+        "id_119",
+        "id_120",
+        "id_121",
+        "id_122",
+        "id_124",
+        "id_126",
+        "id_127",
+        "id_129",
+        "id_130",
+        "id_131",
+        "id_132",
+        "id_134",
+        "id_135",
+        "id_138",
+        "id_140",
+        "id_142",
+        "id_145",
+        "id_148",
+        "id_149",
+        "id_150",
+        "id_152",
+        "id_153",
+        "id_157",
+        "id_160",
+        "id_161",
+        "id_162",
+        "id_165",
+        "id_166",
+        "id_172",
+        "id_176",
+        "id_177",
+        "id_18",
+        "id_181",
+        "id_183",
+        "id_184",
+        "id_186",
+        "id_187",
+        "id_189",
+        "id_42",
+        "id_46"
+      ]
+    }
+  },
+  "m2": {
+    "full": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984698351492018,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757906317150284,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918302901768462,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.9884462952580837,
+          "channel_aware": {
+            "channel_precision": 0.9653586974719572,
+            "channel_recall": 0.5671005440440609,
+            "channel_F0.50": 0.8128599735089753
+          }
+        }
+      },
+      "alarm_episodes": 737,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.226959999944995,
+      "alarm_occupancy": 0.03313544313465111,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "distance_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.0963779276176345,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.1149338656307552,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9227153647592077,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.9327441014261124,
+          "channel_aware": {
+            "channel_precision": 0.9631794463976785,
+            "channel_recall": 0.41016444390557727,
+            "channel_F0.50": 0.7291994468601949
+          }
+        }
+      },
+      "alarm_episodes": 420,
+      "false_alarm_episodes": 28,
+      "unannotated_alarm_hours": 59.771998333278056,
+      "alarm_occupancy": 0.03456853529911181,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_recurrence_screening": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984698351492018,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757906317150284,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918302901768462,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.9884462952580837,
+          "channel_aware": {
+            "channel_precision": 0.9653586974719572,
+            "channel_recall": 0.5671005440440609,
+            "channel_F0.50": 0.8128599735089753
+          }
+        }
+      },
+      "alarm_episodes": 739,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.226959999944995,
+      "alarm_occupancy": 0.03298796860487054,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_historical_support": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.49809259288522156,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.49847290919463044,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9877903667892316,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.985233720018648,
+          "channel_aware": {
+            "channel_precision": 0.9644263770299683,
+            "channel_recall": 0.5725170752974462,
+            "channel_F0.50": 0.8160151064105204
+          }
+        }
+      },
+      "alarm_episodes": 744,
+      "false_alarm_episodes": 3,
+      "unannotated_alarm_hours": 55.68573999993972,
+      "alarm_occupancy": 0.03592366119891443,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_two_sample_pulse_handling": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984565277317855,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757807773045401,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918240206790828,
+          "Event_Recall": 0.9779005524861878,
+          "Event_F05": 0.9890076980598849,
+          "channel_aware": {
+            "channel_precision": 0.9681211284111838,
+            "channel_recall": 0.5698784197797261,
+            "channel_F0.50": 0.8163053809783029
+          }
+        }
+      },
+      "alarm_episodes": 738,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.55071249994472,
+      "alarm_occupancy": 0.03320884710974689,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_accumulator_reset_correction": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.18690629145914647,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.21366518102433066,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9614268981432234,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.964138209307826,
+          "channel_aware": {
+            "channel_precision": 0.9653586974719572,
+            "channel_recall": 0.5671005440440609,
+            "channel_F0.50": 0.8128599735089753
+          }
+        }
+      },
+      "alarm_episodes": 748,
+      "false_alarm_episodes": 13,
+      "unannotated_alarm_hours": 46.221349999945,
+      "alarm_occupancy": 0.03372285105001161,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_single_observation_pulse": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984552689317505,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757798451325479,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918219344655415,
+          "Event_Recall": 0.9779005524861878,
+          "Event_F05": 0.9890060385531031,
+          "channel_aware": {
+            "channel_precision": 0.9681211284111838,
+            "channel_recall": 0.5685347061066759,
+            "channel_F0.50": 0.8152897295159373
+          }
+        }
+      },
+      "alarm_episodes": 721,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.581337499945,
+      "alarm_occupancy": 0.03322064805744224,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_level_transition": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.4274320651718205,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.4402101209180139,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9861667908866186,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.9839411448378548,
+          "channel_aware": {
+            "channel_precision": 0.9653586974719572,
+            "channel_recall": 0.5671005440440609,
+            "channel_F0.50": 0.8128599735089753
+          }
+        }
+      },
+      "alarm_episodes": 739,
+      "false_alarm_episodes": 4,
+      "unannotated_alarm_hours": 38.806962499945,
+      "alarm_occupancy": 0.033238630340763964,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_initial_distance_corrections": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.4274216607307838,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.440201292224305,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9861739993397415,
+          "Event_Recall": 0.9779005524861878,
+          "Event_F05": 0.9845081293972915,
+          "channel_aware": {
+            "channel_precision": 0.9681211284111838,
+            "channel_recall": 0.5685347061066759,
+            "channel_F0.50": 0.8152897295159373
+          }
+        }
+      },
+      "alarm_episodes": 723,
+      "false_alarm_episodes": 4,
+      "unannotated_alarm_hours": 39.161339999945,
+      "alarm_occupancy": 0.03332383526355509,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "without_cross_channel_voting": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984698351492018,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757906317150284,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918144160664739,
+          "Event_Recall": 0.9723756906077348,
+          "Event_F05": 0.9878647427641807,
+          "channel_aware": {
+            "channel_precision": 0.9608587851681774,
+            "channel_recall": 0.4027574269207717,
+            "channel_F0.50": 0.7211017021571399
+          }
+        }
+      },
+      "alarm_episodes": 394,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.226959999944995,
+      "alarm_occupancy": 0.03312922070924765,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "pulse_distance_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984698351492018,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757906317150284,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918302901768462,
+          "Event_Recall": 0.9751381215469613,
+          "Event_F05": 0.9884462952580837,
+          "channel_aware": {
+            "channel_precision": 0.9653586974719572,
+            "channel_recall": 0.5684080097198022,
+            "channel_F0.50": 0.8138421338144433
+          }
+        }
+      },
+      "alarm_episodes": 746,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.226959999944995,
+      "alarm_occupancy": 0.033135606405288516,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    },
+    "pulse_veto_only": {
+      "profiles": {
+        "Anomaly": {
+          "event_count": 6,
+          "Event_Precision": 0.5984565277317855,
+          "Event_Recall": 0.5,
+          "Event_F05": 0.5757807773045401,
+          "channel_aware": {
+            "channel_precision": 0.16666666666666666,
+            "channel_recall": 0.041666666666666664,
+            "channel_F0.50": 0.10416666666666667
+          }
+        },
+        "Anomaly+Rare": {
+          "event_count": 362,
+          "Event_Precision": 0.9918240206790828,
+          "Event_Recall": 0.9779005524861878,
+          "Event_F05": 0.9890076980598849,
+          "channel_aware": {
+            "channel_precision": 0.9681211284111838,
+            "channel_recall": 0.5685709541039848,
+            "channel_F0.50": 0.8153232206728348
+          }
+        }
+      },
+      "alarm_episodes": 729,
+      "false_alarm_episodes": 2,
+      "unannotated_alarm_hours": 37.55071249994472,
+      "alarm_occupancy": 0.033208683839109486,
+      "anomaly_hits": [
+        "id_615",
+        "id_631",
+        "id_635"
+      ]
+    }
+  }
+}

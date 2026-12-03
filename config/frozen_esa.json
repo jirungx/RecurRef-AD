@@ -1,0 +1,513 @@
+{
+  "model": "RecurRef-AD",
+  "minimum_supported_blocks": 1,
+  "historical_blocks": 4,
+  "max_anchors_per_block": 1024,
+  "query": 100,
+  "reference": 500,
+  "stride": 5,
+  "reference_shift": 100,
+  "two_observation_pulse_return_fraction": 0.25,
+  "two_observation_pulse_max_cadence_ratio": 3,
+  "vote_lifetime_seconds": 1,
+  "vote_quorum": 3,
+  "historical_support_multiplier": {
+    "m1": 1.0,
+    "m2": 2.0
+  },
+  "selection_scope": "Official Test exploratory post hoc design selection, no independent validation",
+  "dataset_doi": "10.5281/zenodo.15237121",
+  "missions": {
+    "m1": {
+      "fit_end": "2006-10-01",
+      "test_start": "2007-01-01",
+      "test_stop": "2014-01-01",
+      "support_boundary": 1.0,
+      "archive_name": "ESA-Mission1.zip",
+      "archive_sha256": "ba28f761b1deab4dbba4728793bff139fea39dbf9cf0d9c559d619ffe75d5a72",
+      "channels": {
+        "channel_12": {
+          "distance_threshold": 0.1471326758619398,
+          "jump_boundary": 0.09357869625091553
+        },
+        "channel_13": {
+          "distance_threshold": 0.1467794526834041,
+          "jump_boundary": 0.10605776309967041
+        },
+        "channel_14": {
+          "distance_threshold": 0.11509755463339388,
+          "jump_boundary": 0.09656310081481934
+        },
+        "channel_15": {
+          "distance_threshold": 0.09715207340195775,
+          "jump_boundary": 0.08245587348937988
+        },
+        "channel_16": {
+          "distance_threshold": 0.14172100462019444,
+          "jump_boundary": 0.12503504753112793
+        },
+        "channel_17": {
+          "distance_threshold": 0.18476236215792596,
+          "jump_boundary": 0.09648847579956055
+        },
+        "channel_18": {
+          "distance_threshold": 0.3226613188162446,
+          "jump_boundary": 0.10855114459991455
+        },
+        "channel_19": {
+          "distance_threshold": 0.40398987103253603,
+          "jump_boundary": 0.09981822967529297
+        },
+        "channel_20": {
+          "distance_threshold": 0.1989466438535601,
+          "jump_boundary": 0.1185297966003418
+        },
+        "channel_21": {
+          "distance_threshold": 0.11970544722862542,
+          "jump_boundary": 0.10149312019348145
+        },
+        "channel_22": {
+          "distance_threshold": 0.10458109027240425,
+          "jump_boundary": 0.0924539566040039
+        },
+        "channel_23": {
+          "distance_threshold": 0.0968630756251514,
+          "jump_boundary": 0.0824558436870575
+        },
+        "channel_24": {
+          "distance_threshold": 0.14521468919701874,
+          "jump_boundary": 0.13219714164733887
+        },
+        "channel_25": {
+          "distance_threshold": 0.22071078326553106,
+          "jump_boundary": 0.10251975059509277
+        },
+        "channel_26": {
+          "distance_threshold": 0.22687883023172617,
+          "jump_boundary": 0.11458241939544678
+        },
+        "channel_27": {
+          "distance_threshold": 0.18857700051739812,
+          "jump_boundary": 0.10605776309967041
+        },
+        "channel_28": {
+          "distance_threshold": 0.29373237350955606,
+          "jump_boundary": 0.10605776309967041
+        },
+        "channel_29": {
+          "distance_threshold": 0.1228758473880589,
+          "jump_boundary": 0.1025916337966919
+        },
+        "channel_30": {
+          "distance_threshold": 0.11103533464483917,
+          "jump_boundary": 0.09656310081481934
+        },
+        "channel_31": {
+          "distance_threshold": 0.10580881382338703,
+          "jump_boundary": 0.0924539566040039
+        },
+        "channel_32": {
+          "distance_threshold": 0.14215030358172953,
+          "jump_boundary": 0.12503504753112793
+        },
+        "channel_33": {
+          "distance_threshold": 0.13844491075724363,
+          "jump_boundary": 0.12503504753112793
+        },
+        "channel_34": {
+          "distance_threshold": 0.13041718257591128,
+          "jump_boundary": 0.09501618146896362
+        },
+        "channel_35": {
+          "distance_threshold": 0.3645421366672963,
+          "jump_boundary": 0.10251975059509277
+        },
+        "channel_36": {
+          "distance_threshold": 0.2876921184360981,
+          "jump_boundary": 0.10605770349502563
+        },
+        "channel_37": {
+          "distance_threshold": 0.2700091269798577,
+          "jump_boundary": 0.11853682994842529
+        },
+        "channel_38": {
+          "distance_threshold": 0.11260563647374511,
+          "jump_boundary": 0.09656310081481934
+        },
+        "channel_39": {
+          "distance_threshold": 0.10426447284407914,
+          "jump_boundary": 0.0924539566040039
+        },
+        "channel_40": {
+          "distance_threshold": 0.1418897737748921,
+          "jump_boundary": 0.11768078804016113
+        },
+        "channel_41": {
+          "distance_threshold": 0.09086719201877713,
+          "jump_boundary": 0.06592845916748047
+        },
+        "channel_42": {
+          "distance_threshold": 0.11651601176708937,
+          "jump_boundary": 0.09960460662841797
+        },
+        "channel_43": {
+          "distance_threshold": 0.09188471036031842,
+          "jump_boundary": 0.06330108642578125
+        },
+        "channel_44": {
+          "distance_threshold": 0.0991776641458273,
+          "jump_boundary": 0.08501577377319336
+        },
+        "channel_45": {
+          "distance_threshold": 0.10348031250759959,
+          "jump_boundary": 0.07461118698120117
+        },
+        "channel_46": {
+          "distance_threshold": 0.11641812417656183,
+          "jump_boundary": 0.10133767127990723
+        },
+        "channel_47": {
+          "distance_threshold": 0.00017531149023852777,
+          "jump_boundary": 0.00015182187780737877
+        },
+        "channel_48": {
+          "distance_threshold": 0.00017615497267797764,
+          "jump_boundary": 0.00016192160546779633
+        },
+        "channel_49": {
+          "distance_threshold": 0.00015456015353265684,
+          "jump_boundary": 0.00014168163761496544
+        },
+        "channel_50": {
+          "distance_threshold": 0.07334485836327076,
+          "jump_boundary": 0.06378579139709473
+        },
+        "channel_51": {
+          "distance_threshold": 0.07464429934043437,
+          "jump_boundary": 0.06802916526794434
+        },
+        "channel_52": {
+          "distance_threshold": 0.06507077207788825,
+          "jump_boundary": 0.059525489807128906
+        },
+        "channel_57": {
+          "distance_threshold": 0.07534137275069952,
+          "jump_boundary": 0.06228470802307129
+        },
+        "channel_58": {
+          "distance_threshold": 0.07582783175166696,
+          "jump_boundary": 0.06228446960449219
+        },
+        "channel_59": {
+          "distance_threshold": 0.07150268089026213,
+          "jump_boundary": 0.058615684509277344
+        },
+        "channel_60": {
+          "distance_threshold": 0.07732179330196232,
+          "jump_boundary": 0.06593632698059082
+        },
+        "channel_61": {
+          "distance_threshold": 0.21512093022465706,
+          "jump_boundary": 0.03138462734222408
+        },
+        "channel_62": {
+          "distance_threshold": 0.19943665713071823,
+          "jump_boundary": 0.0281413202285766
+        },
+        "channel_63": {
+          "distance_threshold": 0.0854816660284996,
+          "jump_boundary": 0.012210426807403536
+        },
+        "channel_64": {
+          "distance_threshold": 0.001567899453220889,
+          "jump_boundary": 0.0012543201446533203
+        },
+        "channel_65": {
+          "distance_threshold": 0.0022173435718286783,
+          "jump_boundary": 0.0012543201446533203
+        },
+        "channel_66": {
+          "distance_threshold": 0.005836561322212219,
+          "jump_boundary": 0.0012369155883789062
+        },
+        "channel_70": {
+          "distance_threshold": 0.0885380762629211,
+          "jump_boundary": 0.06742691993713379
+        },
+        "channel_71": {
+          "distance_threshold": 0.05824133055284619,
+          "jump_boundary": 0.058298349380493164
+        },
+        "channel_72": {
+          "distance_threshold": 0.06474219262599945,
+          "jump_boundary": 0.06378674507141113
+        },
+        "channel_73": {
+          "distance_threshold": 0.1056121475994587,
+          "jump_boundary": 0.06923747062683105
+        },
+        "channel_74": {
+          "distance_threshold": 0.11122204782441258,
+          "jump_boundary": 0.06925606727600098
+        },
+        "channel_75": {
+          "distance_threshold": 0.08002986153587699,
+          "jump_boundary": 0.049188852310180664
+        },
+        "channel_76": {
+          "distance_threshold": 0.07817005831748247,
+          "jump_boundary": 0.045548439025878906
+        }
+      },
+      "accumulator_rules": {}
+    },
+    "m2": {
+      "fit_end": "2001-07-01",
+      "test_start": "2001-10-01",
+      "test_stop": "2003-07-01",
+      "support_boundary": 2.0,
+      "archive_name": "ESA-Mission2.zip",
+      "archive_sha256": "e8a89be1917b6754a10bd323441e87a82c8cf2e84ed162442c2dcf72ecc346d5",
+      "channels": {
+        "channel_10": {
+          "distance_threshold": 0.3598603469436057,
+          "jump_boundary": 0.003775358200073242
+        },
+        "channel_11": {
+          "distance_threshold": 0.02210572629701346,
+          "jump_boundary": 0.003641366958618164
+        },
+        "channel_12": {
+          "distance_threshold": 0.01153160737703729,
+          "jump_boundary": 0.002664804458618164
+        },
+        "channel_13": {
+          "distance_threshold": 0.006005471931985085,
+          "jump_boundary": 0.00119923836469904
+        },
+        "channel_14": {
+          "distance_threshold": 0.005290487247975761,
+          "jump_boundary": 0.0013172626495361328
+        },
+        "channel_15": {
+          "distance_threshold": 0.009442801434488501,
+          "jump_boundary": 0.001125335693359375
+        },
+        "channel_16": {
+          "distance_threshold": 0.021607152215437964,
+          "jump_boundary": 0.002492189407348633
+        },
+        "channel_17": {
+          "distance_threshold": 0.013282384126796387,
+          "jump_boundary": 0.0018219947814941406
+        },
+        "channel_18": {
+          "distance_threshold": 0.004355045981355943,
+          "jump_boundary": 0.0015769779852083804
+        },
+        "channel_19": {
+          "distance_threshold": 0.009126105171162635,
+          "jump_boundary": 0.0024477243423461914
+        },
+        "channel_20": {
+          "distance_threshold": 0.005712065380066633,
+          "jump_boundary": 0.0019136667251586914
+        },
+        "channel_21": {
+          "distance_threshold": 0.11598816700279713,
+          "jump_boundary": 0.0011867284774780273
+        },
+        "channel_22": {
+          "distance_threshold": 0.08090658375294879,
+          "jump_boundary": 0.0009679794311523438
+        },
+        "channel_23": {
+          "distance_threshold": 0.1103125431254739,
+          "jump_boundary": 0.0010459423065185547
+        },
+        "channel_24": {
+          "distance_threshold": 0.13428504469629843,
+          "jump_boundary": 0.001163184642791748
+        },
+        "channel_25": {
+          "distance_threshold": 4.2711927094110647e-11,
+          "jump_boundary": 8.210974900002566e-12
+        },
+        "channel_26": {
+          "distance_threshold": 1.594485638358248e-11,
+          "jump_boundary": 5.36888582203244e-12
+        },
+        "channel_27": {
+          "distance_threshold": 2.7812515745323507e-11,
+          "jump_boundary": 8.075233190463216e-12
+        },
+        "channel_28": {
+          "distance_threshold": 2.513358477503752e-11,
+          "jump_boundary": 8.61337304258747e-12
+        },
+        "channel_58": {
+          "distance_threshold": 0.17003258690238,
+          "jump_boundary": 0.02797675132751465
+        },
+        "channel_59": {
+          "distance_threshold": 0.1812807098031044,
+          "jump_boundary": 0.027935504913330078
+        },
+        "channel_70": {
+          "distance_threshold": 1.7814334519207478,
+          "jump_boundary": 0.3105769157409668
+        },
+        "channel_71": {
+          "distance_threshold": 1.6926500434055924,
+          "jump_boundary": 0.28905296325683594
+        },
+        "channel_72": {
+          "distance_threshold": 1.6908984398469329,
+          "jump_boundary": 0.29472804069519043
+        },
+        "channel_73": {
+          "distance_threshold": 1.4787052012979984,
+          "jump_boundary": 0.23322558403015137
+        },
+        "channel_74": {
+          "distance_threshold": 0.0721085995901376,
+          "jump_boundary": 0.021428585052490234
+        },
+        "channel_75": {
+          "distance_threshold": 1.8401192128658295,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_76": {
+          "distance_threshold": 1.8531160056591034,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_77": {
+          "distance_threshold": 1.857074499130249,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_78": {
+          "distance_threshold": 1.7832872816361487,
+          "jump_boundary": 0.3108401298522949
+        },
+        "channel_79": {
+          "distance_threshold": 1.6855943389236927,
+          "jump_boundary": 0.28945064544677734
+        },
+        "channel_80": {
+          "distance_threshold": 1.6942192181013525,
+          "jump_boundary": 0.2945442199707031
+        },
+        "channel_81": {
+          "distance_threshold": 1.4776704534888268,
+          "jump_boundary": 0.23469922018051148
+        },
+        "channel_82": {
+          "distance_threshold": 0.0710061420686543,
+          "jump_boundary": 0.021428585052490234
+        },
+        "channel_83": {
+          "distance_threshold": 1.8496568500995636,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_84": {
+          "distance_threshold": 1.8441218137741089,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_85": {
+          "distance_threshold": 1.846660077571869,
+          "jump_boundary": 0.3185575008392334
+        },
+        "channel_86": {
+          "distance_threshold": 0.11587320175021887,
+          "jump_boundary": 0.04353189468383789
+        },
+        "channel_87": {
+          "distance_threshold": 0.11772249266505241,
+          "jump_boundary": 0.05223846435546875
+        },
+        "channel_88": {
+          "distance_threshold": 0.18549002707004547,
+          "jump_boundary": 0.06094479560852051
+        },
+        "channel_89": {
+          "distance_threshold": 0.13306600973010063,
+          "jump_boundary": 0.03500556945800781
+        },
+        "channel_9": {
+          "distance_threshold": 0.00870942889014259,
+          "jump_boundary": 0.0020798833370208603
+        },
+        "channel_90": {
+          "distance_threshold": 0.1429632492363453,
+          "jump_boundary": 0.03482556343078613
+        },
+        "channel_91": {
+          "distance_threshold": 0.1800554059445858,
+          "jump_boundary": 0.0610349178314209
+        },
+        "channel_96": {
+          "distance_threshold": 1.8271097540855408,
+          "jump_boundary": 0.05943026248654808
+        },
+        "channel_97": {
+          "distance_threshold": 1.3825392723083496,
+          "jump_boundary": 0.058357549357824015
+        },
+        "channel_98": {
+          "distance_threshold": 1.4639568328857422,
+          "jump_boundary": 0.05424499431627794
+        }
+      },
+      "accumulator_rules": {
+        "channel_96": {
+          "direction": 1,
+          "max_gap": 54000000000,
+          "low": 0.14077973365783691,
+          "high": 0.9176165461540222,
+          "reset_limit": 0.4638895317912102,
+          "forward_limit": 0.11731135845184326,
+          "fit_resets": 4,
+          "fit_direction_share": 0.9994980549629816,
+          "historical_reset_origins": [
+            0.9618219137191772,
+            0.9176165461540222,
+            0.9543755054473877,
+            0.9601892232894897
+          ]
+        },
+        "channel_97": {
+          "direction": 1,
+          "max_gap": 54000000000,
+          "low": 0.2222476601600647,
+          "high": 0.915165588259697,
+          "reset_limit": 0.4646219667047262,
+          "forward_limit": 0.11769282817840576,
+          "fit_resets": 4,
+          "fit_direction_share": 0.99989688063934,
+          "historical_reset_origins": [
+            0.9455558061599731,
+            0.9261005520820618,
+            0.9895933270454407,
+            0.9446402788162231
+          ]
+        },
+        "channel_98": {
+          "direction": 1,
+          "max_gap": 54000000000,
+          "low": 0.24470894038677216,
+          "high": 0.8677996173501015,
+          "reset_limit": 0.49074541544541717,
+          "forward_limit": 0.11799801141023636,
+          "fit_resets": 4,
+          "fit_direction_share": 0.9999387780090608,
+          "historical_reset_origins": [
+            0.8912489414215088,
+            1.0,
+            1.0,
+            0.9657434821128845
+          ]
+        }
+      }
+    }
+  }
+}

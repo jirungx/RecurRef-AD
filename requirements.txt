@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.3.3
+numba==0.63.1
+llvmlite==0.46.0
+rocket-fft==0.3.1
+portion==2.6.3
+sortedcontainers==2.4.0
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6
