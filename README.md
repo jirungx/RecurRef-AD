@@ -64,26 +64,7 @@ Each run creates one subdirectory per mission (`m1` or `m2`).
 | `evaluation.json` | Detailed scores, detected event IDs, and whether the run matched the stored reference metrics |
 | `channels/` | Cached channel results for resuming the same run |
 
-### Expected results
 
-The table reports full-mission performance for the Anomaly category.
-
-| Mission | Event precision | Event recall | Anomaly F0.5 | Detected anomalies |
-| --- | ---: | ---: | ---: | ---: |
-| 1 | 0.9769 | 0.7818 | 0.9305 | 43 / 55 |
-| 2 | 0.5985 | 0.5000 | 0.5758 | 3 / 6 |
-
-## Baseline references
-
-| Method | Source used to implement or evaluate the comparison |
-| --- | --- |
-| Isolation Forest | [ESA-ADB implementation](https://github.com/kplabs-pl/ESA-ADB/tree/aeebcd9ecd3e7266d6d6a035a8081b3da83dfe33/TimeEval-algorithms/iforest) |
-| Windowed Isolation Forest | [ESA-ADB subsequence implementation](https://github.com/kplabs-pl/ESA-ADB/tree/aeebcd9ecd3e7266d6d6a035a8081b3da83dfe33/TimeEval-algorithms/subsequence_if) |
-| Telemanom | [Telemanom-ESA source](https://github.com/kplabs-pl/ESA-ADB/tree/aeebcd9ecd3e7266d6d6a035a8081b3da83dfe33/TimeEval-algorithms/telemanom_esa) |
-| DC-VAE | [ESA-ADB implementation](https://github.com/kplabs-pl/ESA-ADB/tree/aeebcd9ecd3e7266d6d6a035a8081b3da83dfe33/TimeEval-algorithms/dc_vae) |
-| SMED | [PHM 2025 paper](https://papers.phmsociety.org/index.php/phmap/article/download/4465/phmap_2025_4465) for detection. [Public implementation](https://github.com/Alessandro-Lucchetti/esa-adb-benchmarking/tree/ba095353913465c9974c3999ad26fdb3ca93cef9/src/tsadbench/detectors/smed) for runtime. |
-| Q-GPR | [Author-provided alarms](https://github.com/Alessandro-Lucchetti/esa-adb-benchmarking/blob/ba095353913465c9974c3999ad26fdb3ca93cef9/results/qgpr_predictions.zip) for Mission 1. [Benchmark paper](https://doi.org/10.1016/j.ast.2026.113957) for the Mission 2 implementation. |
-| VGCL | [Author repository](https://github.com/DerKuhno/validation-gated-continual-learning/tree/636ac05995f52d3a12b6c7186646757a28c900eb) |
 | Adaptive EVT | [Method paper](https://arxiv.org/abs/2609.10017) |
 
 ## Source code
